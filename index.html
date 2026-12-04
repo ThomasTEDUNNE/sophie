@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e1efe6">
+<meta name="description" content="SOPHIE, les outils numériques des enseignants : appréciations et évaluation.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SOPHIE">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./logo.svg">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css">
+<title>SOPHIE — La boîte à outils des enseignants</title>
+<script src="./app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+<header class="topbar">
+  <a class="brand" href="./" aria-label="Accueil SOPHIE"><img src="./logo.svg" width="46" height="46" alt=""><span><strong>SOPHIE</strong><small>ESPACE ENSEIGNANTS</small></span></a>
+  <div class="top-actions"><button id="install" type="button" class="quiet" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>Installer</button><button id="share" type="button" class="quiet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12l8-5M8 12l8 5"/><circle cx="6" cy="12" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Partager</span></button></div>
+</header>
+<main>
+<section class="hero">
+  <p class="eyebrow"><span class="dot"></span> LA SUITE PÉDAGOGIQUE</p>
+  <img class="hero-logo" src="./logo.svg" width="90" height="90" alt="Logo SOPHIE">
+  <h1>Vos outils.<br>Au même endroit.</h1>
+  <p class="intro">Un accès simple à vos applications pédagogiques, pour consacrer plus de temps à l'essentiel.</p>
+</section>
+<section class="tools" aria-label="Applications SOPHIE">
+  <a class="tool" href="https://thomastedunne.github.io/Sophie_Apprecia/">
+    <div class="tool-top"><span class="tool-icon green"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="16" rx="2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6m-6 4h6"/></svg></span><span class="tool-tag">BULLETINS</span></div>
+    <h2>Appréciations</h2><p>Importez les notes de Pronote, générez des appréciations et personnalisez-les avant de les copier.</p>
+    <span class="access">Ouvrir SOPHIE Appréciations <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span>
+  </a>
+  <a class="tool" href="https://sophie-eval.netlify.app/">
+    <div class="tool-top"><span class="tool-icon blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6m-11 5 2 2 4-4"/></svg></span><span class="tool-tag">ÉVALUATIONS</span></div>
+    <h2>Évaluation</h2><p>Préparez vos évaluations, renseignez les résultats et suivez le travail de vos élèves.</p>
+    <span class="access">Ouvrir SOPHIE Évaluation <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span>
+  </a>
+</section>
+<section class="install-info"><span class="mini-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M10 17h4m-2-11v7m-3-3 3 3 3-3"/></svg></span><div><h2>Emportez SOPHIE partout</h2><p>Ajoutez le portail à votre écran d'accueil pour retrouver vos outils en un clic.</p></div><button id="install-help" class="quiet" type="button">Comment installer ?</button></section>
+<div id="offline" role="status" hidden>Vous êtes hors connexion. Le portail reste accessible ; les applications peuvent nécessiter Internet.</div>
+</main>
+<footer><span>SOPHIE · Des outils conçus pour les enseignants</span><span>Portail gratuit · Sans compte pour le HUB</span></footer>
+</div>
+<dialog id="help"><form method="dialog"><button class="close" value="close" aria-label="Fermer">×</button></form><h2>Installer SOPHIE</h2><p id="install-guide">Dans Chrome ou Edge, ouvrez le menu du navigateur et choisissez Installer l’application. Sur iPhone ou iPad, ouvrez SOPHIE dans Safari, touchez Partager, puis Sur l’écran d’accueil.</p><button id="help-install" type="button" hidden>Installer maintenant</button></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>
