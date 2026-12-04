@@ -1,6 +1,6 @@
 "use strict";
-const CACHE="sophie-hub-v6";
-const ASSETS=["./","./index.html","./style.css","./app.js","./logo.svg","./evaluation.svg","./manifest.webmanifest","./icon-192.png","./icon-512.png"];
+const CACHE="sophie-hub-v7";
+const ASSETS=["./","./index.html","./style.css","./app.js","./logo.svg","./appreciation.svg","./pp.svg","./evaluation.svg","./manifest.webmanifest","./icon-192.png","./icon-512.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("sophie-hub-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{const req=e.request,url=new URL(req.url);if(req.method!=="GET"||url.origin!==self.location.origin||!url.href.startsWith(self.registration.scope))return;const allowed=ASSETS.some(path=>new URL(path,self.registration.scope).href===url.href);if(!allowed)return;e.respondWith(fetch(req).then(response=>{if(response.ok){const copy=response.clone();e.waitUntil(caches.open(CACHE).then(cache=>cache.put(req,copy)).catch(()=>{}))}return response}).catch(async()=>await caches.match(req)||(req.mode==="navigate"?await caches.match(new URL("./index.html",self.registration.scope).href):null)||Response.error()))});
