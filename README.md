@@ -20,3 +20,5 @@ Les applications sont indépendantes ; leurs propres conditions de connexion et 
 Le manifeste utilise un périmètre relatif au portail. Le service worker met en cache exclusivement ses fichiers statiques et ne contrôle pas les autres applications. La navigation hors connexion du portail ne rend pas les applications distantes utilisables hors connexion.
 
 Installation : bouton Installer ou menu du navigateur ; sur iOS, Safari → Partager → Sur l'écran d'accueil.
+
+Publication initiale : GitHub Pages activé sur main, dossier racine.
